@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="hicksmx_MauiContactList.ContactDetailsPage"
+             Title="Contact Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Image x:Name="ContactImage" HeightRequest="240" Aspect="AspectFit" />
+
+            <Label x:Name="NameLabel" FontAttributes="Bold" FontSize="20" />
+            <Label x:Name="EmailLabel" />
+            <Label x:Name="PhoneLabel" />
+            <Label x:Name="DescLabel" LineBreakMode="WordWrap" />
+
+            <Button Text="Back" Clicked="OnBackClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
